@@ -45,4 +45,5 @@ row per month; a re-run in the same month replaces its row). Newest at the botto
 |---------|------------------------------|---------------------|-----------------------------|------|
 <!-- SCORECARD:ROWS:START -->
 | 2026-08 | governance-first | yes | 95% (robust) | ✅ Holding |
+| 2026-12 | governance-first | yes | 70% (modest) | ✅ Holding |
 <!-- SCORECARD:ROWS:END -->
